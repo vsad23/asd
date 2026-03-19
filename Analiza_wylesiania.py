@@ -29,7 +29,7 @@ for year in years:
     if img_bgr is None: continue
     img_rgb = cv2.cvtColor(img_bgr, cv2.COLOR_BGR2RGB)
 
-    # Equalizacja histogramu (wizualizacja)
+    # Equalizacja histogramu 
     hsv = cv2.cvtColor(img_rgb, cv2.COLOR_RGB2HSV)
     hsv[:, :, 2] = cv2.equalizeHist(hsv[:, :, 2])
     equalized_images.append(cv2.cvtColor(hsv, cv2.COLOR_HSV2RGB))
